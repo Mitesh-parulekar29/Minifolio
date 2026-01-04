@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            font-family:Arial, Helvetica, sans-serif;
+            background-color:#fda604 ;
+            padding: 40px;
+        }
+
+        #container
+        {
+            background-color: #f7ef87;
+            max-width: 600px;
+            margin:auto;
+            border-radius: 14px;
+            padding: 40px;
+        }
+
+        h1,#skills,#about,#content
+        {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            text-align: center;
+        }
+
+        #skill
+        {
+            display:inline-block;
+            background-color: white;
+            padding: 8px 14px;
+            border-radius: 20px;
+            margin: 5px;
+            font-weight: bold;
+            color:#fda604;
+        }
+
+        #actions
+        {
+            display: flex;
+            flex-direction: row;
+            justify-content: center;
+            gap: 12px;
+            margin: 20px;
+        }
+
+        button
+        {
+            border-radius: 8px;
+            background-color: #fda604;
+            color: white;
+            padding: 12px 14px;
+            border:0;
+            font-weight: bold   ;
+            cursor: pointer;
+            
+        }
+
+        #content
+        {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: white;
+            padding: 16px;
+            display: none;  
+            border-radius: 8px;
+            color: #fda604;
+            font-weight: bold;
+        }
+
+        #highlight
+        {
+            color: #fd6804;
+            font-weight: bold;
+        }
+
+        @media(max-width:600px)
+        {
+            #actions
+            {
+                flex-direction: column  ;
+            }
+            
+        }
+        
+    </style>
+</head>
+<body>
+    <div id="container">
+        <h1>MITESH</h1>
+        <p id="about"> Hello ! Iam Mitesh,   Iam learning <span id="highlight">MERN Stack</span> devlopement</p>
+
+        <div id="skills">
+            <p id="skill">HTML</p>
+            <p id="skill">CSS</p>
+            <p id="skill">JavaScript</p>
+        </div>
+        <div id="actions">
+            <button onclick=showAbout()>About US</button>
+            <button onclick=showCert()>Certificates</button>
+            <button onclick=showContact()>Contact US</button>
+            <button onclick=showProject()>Projects</button>
+        </div>
+
+        <div id="content">
+
+        </div>
+    </div>
+
+    <script>
+        let contentbox = document.getElementById("content")
+
+        function showAbout()
+        {
+            contentbox.style.display="block";
+            contentbox.innerText="Iam Studying In Computer Science Engnnering";
+        }
+
+       function showCert()
+        {
+            contentbox.style.display="block";
+            contentbox.innerText="JAVA Full Stack Developer";
+        }
+        function showContact()
+        {
+            contentbox.style.display="block";
+            contentbox.innerText="9867XXXXXX";
+        }
+        function showProject()
+        {
+            contentbox.style.display="block";
+            contentbox.innerText="Virtual Banking System, Food Website For College Canteens";
+        }
+    </script>
+    
+</body>
+</html>
